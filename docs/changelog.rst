@@ -2,6 +2,16 @@ Changelog
 =========
 
 
+Version 0.19.0
+--------------
+
+Released on 2026-11-30.
+
+* Allow LANGUAGES to be updated.
+* Strip the encoding line read from a dictionary header.
+* Add Ligurian dictionary.
+
+
 Version 0.18.1
 --------------
 
