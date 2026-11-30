@@ -75,6 +75,7 @@ The dictionaries included in LibreOffice are distributed with {{ site.title }}:
 - Icelandic
 - Indonesian
 - Italian
+- Ligurian
 - Lithuanian
 - Latvian
 - Mongolian
